@@ -17,6 +17,17 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - name: Check STATS_TOKEN
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$STATS_TOKEN" ]; then
+            echo "::error::STATS_TOKEN is empty or not set"
+            exit 1
+          fi
+          login=$(curl -sf -H "Authorization: Bearer $STATS_TOKEN" https://api.github.com/user | jq -r .login) || { echo "::error::STATS_TOKEN is invalid or expired"; exit 1; }
+          echo "STATS_TOKEN belongs to: $login"
+
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
