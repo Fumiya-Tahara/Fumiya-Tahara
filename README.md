@@ -15,9 +15,9 @@ Here are some ideas to get you started:
 
 <p>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=Fumiya-Tahara&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+    <img src="./profile/stats.svg" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fumiya-Tahara&layout=compact&theme=tokyonight" alt="Top Languages" />
+    <img src="./profile/top-langs.svg" alt="Top Languages" />
   </a>
 </p>
